@@ -26,8 +26,6 @@ Completed
 
 ## 🎥 Lab Demonstration
 
-## Lab Demonstration
-
 This video walks through securing local Windows accounts on the Office1 workstation. It covers renaming the built-in Administrator account, disabling Guest access, reviewing password expiration settings, and removing the accounts flagged for cleanup in the lab.
 
 **🎬 Video Walkthrough:** [Watch Here](https://drive.google.com/file/d/1R9wYVabCLkY4YW8Q6bjf2rL2KeBe5iT0/view?usp=sharing)
