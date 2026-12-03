@@ -12,8 +12,6 @@ Use Windows Group Policy to limit membership in the local Administrators group t
 - Managing local Administrators group membership
 - Applying least privilege to administrative access
 
-## Key Takeaways
-
 ## Key Takeaway
 
 Group Policy helps enforce least privilege by keeping local administrator access consistent across domain-joined computers. Limiting membership to approved accounts reduces the number of users who can make system-wide changes.
@@ -28,7 +26,6 @@ Completed
 
 ## 🎥 Lab Demonstration
 
-## Lab Demonstration
 
 This walkthrough shows how to use Windows Group Policy to manage membership in the local Administrators group.
 
